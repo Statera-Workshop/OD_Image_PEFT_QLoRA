@@ -2,9 +2,9 @@
   "tag": "v1.0",
   "assets": [
     {
-      "file": "qlora_r8_adapter.pth",
-      "run": "qlora_r8",
-      "sha256": "860bd70631f18dc17c7093101eeac6f1873bc4f3f0f902d1fa0450b5a59a4563",
+      "file": "qlora_nf4_adapter.pth",
+      "run": "qlora_nf4",
+      "sha256": "a85ff8b7bb2dd3b347a5aa48dc2ce637de0c4fb41612d63d0bd1c46983802dc7",
       "bytes": 1271121
     }
   ]
