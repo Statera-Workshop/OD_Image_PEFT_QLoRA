@@ -42,6 +42,16 @@ Reference - v1: per-output-channel int4 base:
 | qlora_r8_s783 | 783 | pass | mAP50_FL36C | 0.654 | 2.643 -> 0.778 | 0.30 | map50_fl36c_zero_shot=0.000, map50_fl36c_4bit_base=0.000, trainable_pct=2.110, sec_per_epoch=102.100, peak_vram_gb=0.630 |
 | qlora_r8_s784 | 784 | pass | mAP50_FL36C | 0.668 | 1.604 -> 0.768 | 0.30 | map50_fl36c_zero_shot=0.000, map50_fl36c_4bit_base=0.000, trainable_pct=2.110, sec_per_epoch=102.500, peak_vram_gb=0.630 |
 
+## Known failures - challengers welcome
+
+These runs of this repository did not pass the S rule. They are kept as they are: no tuning was done after the failure. The mean in the Status table uses the passing runs only, so read it together with this table. The verdict, the reason and the full logs (`results/<run>/result.json`, `loss.jsonl`) are published so that the failure can be checked.
+
+| run | seed | S verdict | reason / value |
+|---|---|---|---|
+| qlora_r8_s782 | 782 | fail(below_min) | 0.0 < 0.01 |
+
+**Looking for challengers.** If you can make this method converge or pass on the same data and budget - a fix, a better setting, a bug report in `code/` - please open an Issue or a Pull Request with your change and the resulting `results/<run>/` files. The S rule above is the bar; a run that meets it will be added to this table with credit.
+
 S verdict rule: completed; training loss of the last 10 % of the steps <= 0.8 x the first 10 % (1.05 for a fine-tune that starts from a converged model, 0.95-1.0 for adaptation); value >= the job's minimum (stored in `results/<run>/result.json`). `loss.jsonl` holds every step.
 
 ## Weights (Release v1.0)
