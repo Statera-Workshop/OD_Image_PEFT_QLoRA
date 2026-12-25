@@ -41,6 +41,8 @@ Reference - v1: per-output-channel int4 base:
 | qlora_r8_s782 | 782 | fail(below_min) | mAP50_FL36C | 0.000 | 6.242 -> 5.501 | 0.29 | map50_fl36c_zero_shot=0.000, map50_fl36c_4bit_base=0.000, trainable_pct=2.110, sec_per_epoch=100.300, peak_vram_gb=0.630 |
 | qlora_r8_s783 | 783 | pass | mAP50_FL36C | 0.654 | 2.643 -> 0.778 | 0.30 | map50_fl36c_zero_shot=0.000, map50_fl36c_4bit_base=0.000, trainable_pct=2.110, sec_per_epoch=102.100, peak_vram_gb=0.630 |
 | qlora_r8_s784 | 784 | pass | mAP50_FL36C | 0.668 | 1.604 -> 0.768 | 0.30 | map50_fl36c_zero_shot=0.000, map50_fl36c_4bit_base=0.000, trainable_pct=2.110, sec_per_epoch=102.500, peak_vram_gb=0.630 |
+| qlora_r8_s785 | 785 | pass | mAP50_FL36C | 0.509 | 1.821 -> 0.904 | 0.30 | map50_fl36c_zero_shot=0.000, map50_fl36c_4bit_base=0.000, trainable_pct=2.110, sec_per_epoch=102.700, peak_vram_gb=0.630 |
+| qlora_r8_s786 | 786 | pass | mAP50_FL36C | 0.675 | 3.195 -> 0.754 | 0.30 | map50_fl36c_zero_shot=0.000, map50_fl36c_4bit_base=0.000, trainable_pct=2.110, sec_per_epoch=102.200, peak_vram_gb=0.630 |
 
 ## Known failures - challengers welcome
 
